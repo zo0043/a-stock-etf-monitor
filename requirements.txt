@@ -1,0 +1,14 @@
+# A股 ETF 投资监控系统 v2.0
+
+akshare>=1.14
+yfinance>=0.2.31
+pandas>=2.0
+numpy>=1.24
+matplotlib>=3.7
+mplfinance>=0.12
+plotly>=5.0
+backtesting>=0.3.3
+python-telegram-bot>=20.0
+requests>=2.28
+aiohttp>=3.8
+pytest>=7.0

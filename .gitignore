@@ -1,0 +1,12 @@
+__pycache__/
+*.pyc
+*.pyo
+.pytest_cache/
+output/*.png
+output/*.jpg
+output/*.html
+*.egg-info/
+dist/
+build/
+.env
+state.json

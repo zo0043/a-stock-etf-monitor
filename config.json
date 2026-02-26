@@ -1,0 +1,29 @@
+{
+  "bark_key": "WpDF7ajYM9x7xmUzWupW4L",
+  "bark_group": "A股ETF",
+  "risk_threshold": 60,
+  "opportunity_threshold": 40,
+  "notify_on_opportunity": true,
+  "notify_on_risk": true,
+  "watchlist": {
+    "512010.SS": {"name": "医药", "reason": "MACD金叉+突破20日线，政策利好", "added": "2026-02-11"},
+    "512480.SS": {"name": "半导体", "reason": "RSI低位，AI算力主线", "added": "2026-02-11"},
+    "588000.SS": {"name": "科创50", "reason": "RSI低位，AI科技综合", "added": "2026-02-11"}
+  },
+  "watchlist_threshold": 20,
+  "etf_list": {
+    "510300.SS": {"name": "沪深300", "category": "宽基"},
+    "510050.SS": {"name": "上证50", "category": "宽基"},
+    "159915.SZ": {"name": "创业板", "category": "宽基"},
+    "510500.SS": {"name": "中证500", "category": "宽基"},
+    "588000.SS": {"name": "科创50", "category": "宽基"},
+    "512880.SS": {"name": "证券", "category": "行业"},
+    "512660.SS": {"name": "军工", "category": "行业"},
+    "515790.SS": {"name": "光伏", "category": "行业"},
+    "512480.SS": {"name": "半导体", "category": "行业"},
+    "159825.SZ": {"name": "农业", "category": "行业"},
+    "512010.SS": {"name": "医药", "category": "行业"},
+    "512800.SS": {"name": "银行", "category": "行业"},
+    "518880.SS": {"name": "黄金", "category": "商品"}
+  }
+}
